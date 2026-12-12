@@ -28,7 +28,7 @@
   },
   "dependencies": {
     "consola": "^3.4.2",
-    "jsdom": "^29.1.1",
+    "jsdom": "^31.2.0",
     "puppeteer": "^26.1.0",
     "puppeteer-cluster": "^0.25.0",
     "subset-font": "^2.10.0",
